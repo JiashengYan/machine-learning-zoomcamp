@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=mvPER7YfTkw&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR"
+video_duration_seconds: 428
 prev_url: ../09-serverless/10-updates.md
 next_url: 02-tensorflow-serving.md
 ---
@@ -123,3 +124,7 @@ Here is what we will do in this module:
 * running kubernetes on your local machine (lesson six)
 * deploy the two services to kubernetes (lesson seven)
 * move from local to cloud (lesson eight)
+
+<!-- nav:start -->
+[← Previous: Python 3.12 vs TF Lite 2.17](../09-serverless/10-updates.md) · [Next: TensorFlow Serving →](02-tensorflow-serving.md)
+<!-- nav:end -->

@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=deXR2fThYDw&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR"
+video_duration_seconds: 1191
 code:
   - label: Notebook
     path: code/tf-serving-connect.ipynb
@@ -249,3 +250,7 @@ The result for the picture of pants:
 'pants' clearly wins, so the model classified the image correctly.
 
 In the next lesson we turn this notebook into a pre-processing service.
+
+<!-- nav:start -->
+[← Previous: Overview](01-overview.md) · [Next: Creating a pre-processing service →](03-preprocessing.md)
+<!-- nav:end -->

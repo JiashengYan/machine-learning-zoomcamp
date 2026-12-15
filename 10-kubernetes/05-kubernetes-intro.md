@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=UjVkpszDzgk&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR"
+video_duration_seconds: 608
 prev_url: 04-docker-compose.md
 next_url: 06-kubernetes-simple-service.md
 ---
@@ -150,3 +151,7 @@ the next lesson we deploy a simple application to a Kubernetes cluster.
 * HPA horizontal pod autoscaler = allocating resources depending on demand
 * Ingress
 * kubernetes configuration
+
+<!-- nav:start -->
+[← Previous: Running everything locally with Docker-compose](04-docker-compose.md) · [Next: Deploying a simple service to Kubernetes →](06-kubernetes-simple-service.md)
+<!-- nav:end -->

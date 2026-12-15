@@ -188,33 +188,29 @@ ideas and examples.
 
 ### Example post for LinkedIn
 
-```text
-🚀 Completed Module 5 of Machine Learning Zoomcamp 2026!
-
-I packaged a frozen ML model behind a FastAPI service, checked its response,
-and ran the same prediction through a reproducible Docker container.
-
-My repo: <LINK>
-
-#mlzoomcamp @Alexey Grigorev
-```
+> 🚀 Completed Module 5 of Machine Learning Zoomcamp 2026!
+>
+> I packaged a frozen ML model behind a FastAPI service, checked its response,
+> and ran the same prediction through a reproducible Docker container.
+>
+> My repo: [LINK]
+>
+> #mlzoomcamp @Alexey Grigorev
 
 ### Example post for X
 
-```text
-Packaged an ML model as an API in Module 5 of #mlzoomcamp.
-
-✅ Checked the pinned model artifact
-✅ Served predictions with FastAPI
-✅ Built and tested the Docker image
-
-My repo: <LINK>
-```
+> Packaged an ML model as an API in Module 5 of #mlzoomcamp.
+>
+> ✅ Checked the pinned model artifact\
+> ✅ Served predictions with FastAPI\
+> ✅ Built and tested the Docker image
+>
+> My repo: [LINK]
 
 ## Submit the results
 
 Submit the results here:
-<https://courses.datatalks.club/ml-zoomcamp-2026/homework/hw05>.
+<https://datatalks.club/courses/ml-zoomcamp-2026/homework/hw05>.
 
 Submit numeric probabilities to three decimal places. The tolerance is part of
 the grading policy, so numeric answers use the stated tolerance.

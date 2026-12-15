@@ -266,34 +266,30 @@ ideas and examples.
 
 ### Example post for LinkedIn
 
-```text
-🚀 Completed Module 8 of Machine Learning Zoomcamp 2026!
-
-I trained an image classifier with a fixed PyTorch pipeline, recorded baseline
-metrics, and measured the effect of data augmentation on a deterministic
-evaluation set.
-
-My repo: <LINK>
-
-#mlzoomcamp @Alexey Grigorev
-```
+> 🚀 Completed Module 8 of Machine Learning Zoomcamp 2026!
+>
+> I trained an image classifier with a fixed PyTorch pipeline, recorded baseline
+> metrics, and measured the effect of data augmentation on a deterministic
+> evaluation set.
+>
+> My repo: [LINK]
+>
+> #mlzoomcamp @Alexey Grigorev
 
 ### Example post for X
 
-```text
-Trained an image classifier in Module 8 of #mlzoomcamp.
-
-✅ Fixed the seed and evaluation transform
-✅ Recorded baseline loss and accuracy
-✅ Compared training with data augmentation
-
-My repo: <LINK>
-```
+> Trained an image classifier in Module 8 of #mlzoomcamp.
+>
+> ✅ Fixed the seed and evaluation transform\
+> ✅ Recorded baseline loss and accuracy\
+> ✅ Compared training with data augmentation
+>
+> My repo: [LINK]
 
 ## Submit the results
 
 Submit the results here:
-<https://courses.datatalks.club/ml-zoomcamp-2026/homework/hw08>.
+<https://datatalks.club/courses/ml-zoomcamp-2026/homework/hw08>.
 
 Include the two history JSON files or a link to the notebook/script that
 produced them. Numeric answers must use the precision and tolerance stated in

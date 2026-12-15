@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=kBch5oD5BkY&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR"
+video_duration_seconds: 840
 prev_url: 05-docker-image.md
 next_url: 07-api-gateway.md
 ---
@@ -203,3 +204,7 @@ around 1,000 dollars per month for one model - a significant sum.
 We now have a working Lambda function. But we can't use it as a web
 service yet - that's what we'll do in the next lesson with API
 Gateway.
+
+<!-- nav:start -->
+[← Previous: Preparing a Docker image](05-docker-image.md) · [Next: API Gateway: exposing the lambda function →](07-api-gateway.md)
+<!-- nav:end -->

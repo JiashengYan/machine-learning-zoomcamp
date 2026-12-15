@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=89jxeddZtC0&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR"
+video_duration_seconds: 1115
 prev_url: 07-kubernetes-tf-serving.md
 next_url: 09-summary.md
 ---
@@ -184,3 +185,7 @@ This also takes a few minutes, and it deletes the load balancer together
 with the cluster. Afterwards we can check the console: the load balancer
 is gone, the EC2 instance shows as terminated, and there are no clusters
 in EKS.
+
+<!-- nav:start -->
+[← Previous: Deploying TensorFlow models to Kubernetes](07-kubernetes-tf-serving.md) · [Next: Summary →](09-summary.md)
+<!-- nav:end -->

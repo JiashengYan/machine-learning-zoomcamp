@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=mn0BcXJlRFM&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR"
+video_duration_seconds: 360
 prev_url: 12-using-model.md
 next_url: 14-explore-more.md
 ---
@@ -59,3 +60,7 @@ library for more kinds of augmentations, other architectures from
 `keras.applications` such as ResNet50 or MobileNet, and other
 frameworks like PyTorch. In the homework you'll apply the same
 approach to a different dataset - cats vs dogs.
+
+<!-- nav:start -->
+[← Previous: Using the model](12-using-model.md) · [Next: Explore more →](14-explore-more.md)
+<!-- nav:end -->

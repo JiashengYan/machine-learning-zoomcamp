@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=74YmhVM6FTM&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR"
+video_duration_seconds: 982
 code:
   - label: Notebook
     path: notebook.ipynb
@@ -251,3 +252,7 @@ Note: Because we introduce dropout in the neural networks, we will need to train
 * hiding parts of the images (freeze) from being seen by the learning neural network
 * dropout = randomly freezing parts of the image
 * comparing different performance parameters while changing dropout rate and regularization
+
+<!-- nav:start -->
+[← Previous: Adding more layers](08-more-layers.md) · [Next: Data augmentation →](10-augmentation.md)
+<!-- nav:end -->

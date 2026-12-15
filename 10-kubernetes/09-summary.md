@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=J5LMRTIu4jY&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR"
+video_duration_seconds: 508
 prev_url: 08-eks.md
 next_url: 10-explore-more.md
 ---
@@ -112,3 +113,7 @@ And in the next session we will talk about Kubeflow. It's a simpler
 alternative that sits on top of Kubernetes: we don't need to write so
 much YAML, it takes care of some things for us and lets us develop and
 deploy things to Kubernetes faster.
+
+<!-- nav:start -->
+[← Previous: Deploying to EKS](08-eks.md) · [Next: Explore more →](10-explore-more.md)
+<!-- nav:end -->

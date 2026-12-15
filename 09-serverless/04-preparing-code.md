@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=XXBUivsHhec&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR"
+video_duration_seconds: 241
 code:
   - label: Lambda function
     path: code/lambda_function.py
@@ -160,3 +161,7 @@ Before uploading anything to Lambda, we want to package everything in
 a Docker container and make sure the container has TensorFlow Lite,
 keras-image-helper, NumPy and so on. That's what we'll do in the next
 lesson: create the Dockerfile and test it locally.
+
+<!-- nav:start -->
+[← Previous: TensorFlow Lite](03-tensorflow-lite.md) · [Next: Preparing a Docker image →](05-docker-image.md)
+<!-- nav:end -->

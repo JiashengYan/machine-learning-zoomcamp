@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=wyZ9aqQOXvs&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR"
+video_duration_seconds: 298
 prev_url: 06-creating-lambda.md
 next_url: 08-summary.md
 ---
@@ -106,3 +107,7 @@ deploying something like this for real.
 
 That's it for this lesson and for the demos of this session. In the
 next video we summarize everything we learned.
+
+<!-- nav:start -->
+[← Previous: Creating the lambda function](06-creating-lambda.md) · [Next: Summary →](08-summary.md)
+<!-- nav:end -->

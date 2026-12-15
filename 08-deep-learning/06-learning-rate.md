@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=2gPmRRGz0Hc&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR"
+video_duration_seconds: 635
 code:
   - label: Notebook
     path: notebook.ipynb
@@ -265,3 +266,7 @@ Visualizing the training and validation accuracies help us to determine which le
 * learning rate analogy: the speed of reading a book
 * reading fast (skimming thus missing details) vs reading slow (not much progress and leaving out books)
 * finding the optimal learning rate
+
+<!-- nav:start -->
+[← Previous: Transfer learning](05-transfer-learning.md) · [Next: Checkpointing →](07-checkpointing.md)
+<!-- nav:end -->

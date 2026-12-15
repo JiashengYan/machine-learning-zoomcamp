@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=NRpGUx0o3Ps&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR"
+video_duration_seconds: 614
 code:
   - label: Notebook
     path: notebook.ipynb
@@ -190,3 +191,7 @@ add another one to see if it helps.
 * checkpointing saves the model after each training iteration
 * checkpoint conditions may include reaching the best performance
 * keras callbacks
+
+<!-- nav:start -->
+[← Previous: Adjusting the learning rate](06-learning-rate.md) · [Next: Adding more layers →](08-more-layers.md)
+<!-- nav:end -->

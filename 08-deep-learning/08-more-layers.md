@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=bSRRrorvAZs&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR"
+video_duration_seconds: 702
 code:
   - label: Notebook
     path: notebook.ipynb
@@ -220,3 +221,7 @@ In the next section, we'll try different regularization technique to improve the
 * sigmoid: negativ input --> zero, positive input --> straight line
 * relu
 * softmax
+
+<!-- nav:start -->
+[← Previous: Checkpointing](07-checkpointing.md) · [Next: Regularization and dropout →](09-dropout.md)
+<!-- nav:end -->

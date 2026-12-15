@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=R6o_CUmoN9Q&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR"
+video_duration_seconds: 591
 code:
   - label: Notebook
     path: notebook.ipynb
@@ -187,3 +188,7 @@ from tensorflow.keras.utils import load_img
 * encoding images as numpy arrays
 * image size (i.e. 150 x 150 pixels) multiplied by number of colors (i.e. RGB) equals shape of array
 * numpy array dtype as unsigned int8 (uint8) which includes the range from 0 to 255
+
+<!-- nav:start -->
+[← Previous: Fashion classification](01-fashion-classification.md) · [Next: Pre-trained convolutional neural networks →](03-pretrained-models.md)
+<!-- nav:end -->

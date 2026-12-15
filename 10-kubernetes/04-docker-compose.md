@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=ZhQQfpWfkKY&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR"
+video_duration_seconds: 1442
 prev_url: 03-preprocessing.md
 next_url: 05-kubernetes-intro.md
 ---
@@ -151,3 +152,7 @@ test it by posting an image URL to `localhost:9696/predict`:
 - `docker-compose up -d`: run docker compose in detached mode
 - `docker ps`: to see the running containers
 - `docker-compose down`: stop the docker compose
+
+<!-- nav:start -->
+[← Previous: Creating a pre-processing service](03-preprocessing.md) · [Next: Introduction to Kubernetes →](05-kubernetes-intro.md)
+<!-- nav:end -->

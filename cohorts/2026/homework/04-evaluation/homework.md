@@ -157,30 +157,26 @@ ideas and examples.
 
 ### Example post for LinkedIn
 
-```text
-🚀 Completed Module 4 of Machine Learning Zoomcamp 2026!
-
-I evaluated a classifier with ROC AUC, precision, recall, and F1, then used
-cross-validation to measure score variation and tune a parameter.
-
-My repo: <LINK>
-
-#mlzoomcamp @Alexey Grigorev
-```
+> 🚀 Completed Module 4 of Machine Learning Zoomcamp 2026!
+>
+> I evaluated a classifier with ROC AUC, precision, recall, and F1, then used
+> cross-validation to measure score variation and tune a parameter.
+>
+> My repo: [LINK]
+>
+> #mlzoomcamp @Alexey Grigorev
 
 ### Example post for X
 
-```text
-Evaluated a classifier in Module 4 of #mlzoomcamp.
-
-✅ Compared ROC AUC and threshold-based metrics
-✅ Found a useful precision/recall trade-off
-✅ Used 5-fold cross-validation for tuning
-
-My repo: <LINK>
-```
+> Evaluated a classifier in Module 4 of #mlzoomcamp.
+>
+> ✅ Compared ROC AUC and threshold-based metrics\
+> ✅ Found a useful precision/recall trade-off\
+> ✅ Used 5-fold cross-validation for tuning
+>
+> My repo: [LINK]
 
 ## Submit the results
 
-* Submit your results here: https://courses.datatalks.club/ml-zoomcamp-2026/homework/hw04
+* Submit your results here: https://datatalks.club/courses/ml-zoomcamp-2026/homework/hw04
 * The numerical options are calculated from the pinned 2026 release. If your answer doesn't match any option exactly, select the closest one. If it's exactly in between two options, select the higher value.
